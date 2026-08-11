@@ -1,0 +1,14 @@
+{
+    "open github": {
+        "response": "Opening GitHub.",
+        "url": "https://github.com"
+    },
+    "open youtube": {
+        "response": "Opening YouTube.",
+        "url": "https://www.youtube.com"
+    },
+    "open google": {
+        "response": "Opening Google.",
+        "url": "https://www.google.com"
+    }
+}
